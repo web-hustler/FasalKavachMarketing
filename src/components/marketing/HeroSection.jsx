@@ -225,7 +225,13 @@ export default function HeroSection({ onTogglePlay, onJumpToDemo }) {
               >
                 <button
                   type="button"
-                  onClick={() => onTogglePlay('hero')}
+                  onClick={() =>
+                    onTogglePlay('hero', undefined, {
+                      audioUrl: '/audio/advisory-hi.mp3',
+                      lang: 'hi-IN',
+                      label: 'Hindi (हिंदी)',
+                    })
+                  }
                   className="daylight-badge float-badge-c flex px-3 py-1.5 rounded-full bg-[#EBF6E9] border border-sage/30 shadow-card items-center gap-1.5 whitespace-nowrap"
                 >
                   <svg

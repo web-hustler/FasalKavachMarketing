@@ -333,38 +333,38 @@ export const PIPELINE_STEPS = [
 export const AWS_SERVICES = [
   {
     name: 'AWS Amplify',
-    desc: 'Hosts the mobile-first React + Vite PWA over HTTPS for voice & camera support.',
+    desc: 'Hosts the mobile-first React + Vite PWA over HTTPS.',
   },
   {
     name: 'Amazon API Gateway',
-    desc: 'Exposes clean REST endpoints (/plots, /chat, /verify).',
+    desc: 'HTTP API routes and short audio redirects (/a/{plot_id}).',
   },
   {
-    name: 'AWS Lambda (Python 3.12)',
-    desc: 'Runs risk scoring, weather batching, chat routing, and calibration logic.',
+    name: 'AWS Lambda',
+    desc: 'Runs risk scoring, weather batching, and auth in Python.',
   },
   {
     name: 'Amazon DynamoDB',
-    desc: 'Stores plots (phone-index), cluster offsets, and daily risk logs.',
+    desc: '6 tables for users, OTPs, plots, risk logs, and offsets.',
   },
   {
     name: 'Amazon EventBridge',
-    desc: 'Triggers the daily 4:00 PM IST automated risk evaluation schedule.',
+    desc: 'Triggers the automated daily 4:00 PM IST risk check.',
   },
   {
-    name: 'Amazon Bedrock',
-    desc: 'Generates crop-grounded advisories and powers multi-turn Fasal Salah chat.',
+    name: 'S3 & CloudWatch',
+    desc: 'Caches encrypted voice alerts with live error alarms.',
   },
   {
-    name: 'Amazon Polly',
-    desc: 'Synthesizes calm, natural Hindi voice notes for accessible audio guidance.',
+    name: 'Gemini Flash AI',
+    desc: 'Dialect advisories, leaf vision triage, and voice chat.',
   },
   {
-    name: 'Amazon S3',
-    desc: 'Caches generated MP3 audio files so cluster alerts replay instantly at low cost.',
+    name: 'Gemini TTS & edge-tts',
+    desc: 'Natural regional voice alerts with gTTS fallback.',
   },
   {
-    name: 'Amazon SNS',
-    desc: 'Sends consolidated SMS alert digests to farmers and Sarpanch groups.',
+    name: 'Open-Meteo & TextBee',
+    desc: 'Free hourly weather and real +91 OTP/SMS delivery.',
   },
 ];

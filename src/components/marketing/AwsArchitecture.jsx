@@ -33,7 +33,7 @@ export default function AwsArchitecture() {
               Built for Scale, Reliability &amp; Low Cost
             </h2>
             <p className="mt-2.5 text-[0.94rem] text-mint/85 max-w-2xl leading-relaxed">
-              Nine AWS services working together, so every village gets timely warnings at low cost.
+              AWS serverless core paired with free AI, weather &amp; SMS.
             </p>
 
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
